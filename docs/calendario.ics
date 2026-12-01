@@ -7,4 +7,39 @@ X-WR-CALNAME:Concursos docentes - CGE
 X-WR-TIMEZONE:America/Argentina/Buenos_Aires
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:0731d85a068151dded2b96eb@concursos-cge
+DTSTAMP:20261201T083800Z
+DTSTART:20261202T120000Z
+DTEND:20261202T130000Z
+SUMMARY:Concurso Matemática - Escuela Secundaria N.º 36 “Juana Paula Ma
+ nso” – Concordia
+DESCRIPTION:Matemática · 5 hs. · 2.º año “A” · Turno mañana · S
+ uplente (Miércoles de 08:50 a 10:10 hs. – Viernes de 09:30 a 11:30 hs.)
+ \nMatemática · 5 hs. · 2.º año “B” · Turno mañana · Suplente (
+ Martes de 08:50 a 10:10 hs. – Viernes de 09:30 a 11:30 hs.)\nMatemática
+  · 5 hs. · 2.º año “C” · Turno tarde · Suplente (Lunes de 15:05 
+ a 16:25 hs. – Martes de 16:25 a 18:25 hs.)\nMatemática · 5 hs. · 3.º
+  año “A” · Turno mañana · Suplente (Martes de 08:00 a 09:30 hs. 
+ – Miércoles de 10:20 a 12:15 hs.)\nMatemática · 5 hs. · 3.º año 
+ “B” · Turno mañana · Suplente (Miércoles de 10:20 a 11:30 hs. – 
+ Viernes de 09:30 a 11:30 hs.)\nMatemática · 5 hs. · 3.º año “C” 
+ · Turno tarde · Suplente (Lunes de 13:10 a 15:05 hs. – Martes de 15:05
+  a 16:25 hs.)\nMatemática · 5 hs. · 4.º año “A” · Turno tarde ·
+  Suplente (Martes de 13:10 a 15:05 hs. – Jueves de 13:10 a 14:20 hs.)\nh
+ ttps://cge.entrerios.gov.ar/2026/11/escuela-secundaria-n-o-36-juana-paula-
+ manso-concordia-38/
+URL:https://cge.entrerios.gov.ar/2026/11/escuela-secundaria-n-o-36-juana-pa
+ ula-manso-concordia-38/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurso
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concurso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
