@@ -22454,7 +22454,7 @@
    "grupo": "e20f0f73037a83c6",
    "issue": null,
    "issue_abierto": false,
-   "vencido": false,
+   "vencido": true,
    "recordados": [],
    "modificado": "2026-11-30T20:17:24-03:00",
    "avisado": false,
@@ -22798,6 +22798,140 @@
    "avisado": false,
    "parser": 2,
    "firma": "{\"f\": [\"2026-12-02\"], \"i\": [], \"l\": \"calles República de Brasil 875\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/concurso-n105-de-nivel-inicial-primario-y-sus-modalidades-02-12-2026-dpto-concordia/": {
+   "titulo": "Concurso N°105 de Nivel Inicial, Primario y sus modalidades – 02/12/2026 – Dpto. Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "01/12/2026",
+   "visto": "2026-12-02T03:27-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [],
+   "texto": "Compartir Tweet WhatsApp Imprimir La Dirección Departamental de Escuelas Concordia convoca al Concurso N°105 de Suplencias de Nivel Inicial, Primario y sus modalidades. Consideraciones para tener en cuenta: 📌Los cargos de ascenso se cubrirán según Res N°0691/21 CGE y sus modificatorias. 📌Los cargos de Director de 4° Categoría se cubrirán según Res. N°1000/13 CGE. 📌Para los cargos iniciales al empezar cada instancia se procederá con el listado oficial desde el último orden de mérito que adjudicó ",
+   "detalle": [],
+   "fechas": [
+    "2026-12-02"
+   ],
+   "materias": [],
+   "lugar": "calle Hipolito Yrigoyen 505",
+   "ordinal": "segundo llamado",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-01T07:59:36-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-02\"], \"i\": [], \"l\": \"calle Hipolito Yrigoyen 505\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/e-e-a-t-n-o-152-m-m-calderon-concordia-8/": {
+   "titulo": "E.E. A.T. N.º 152 “M. M. Calderón” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "01/12/2026",
+   "visto": "2026-12-02T03:27-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Producción de Aves",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "",
+     "turno": "mañana",
+     "caracter": "suplente",
+     "fecha": "2026-12-03",
+     "hora": null,
+     "clases": [
+      "Martes de 10:05 a 12:00 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-03"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-01T09:00:19-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-03\"], \"i\": [], \"l\": \"\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-5-salto-grande-la-criolla-concordia-12/": {
+   "titulo": "Escuela Secundaria N.º 5 “Salto Grande” – La Criolla – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "01/12/2026",
+   "visto": "2026-12-02T03:27-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Economía",
+     "buscada": false,
+     "hs": 2,
+     "curso": "4.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-02",
+     "hora": "08:15",
+     "clases": [
+      "Jueves de 17:20 a 18:40 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-02"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "primer llamado",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-01T10:53:49-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-02\"], \"i\": [], \"l\": \"\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-16-profesor-gerardo-victorin-concordia-89/": {
+   "titulo": "Escuela Secundaria N.º 16 “Profesor Gerardo Victorín” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "01/12/2026",
+   "visto": "2026-12-02T03:27-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [],
+   "texto": "Compartir Tweet WhatsApp Imprimir CONVOCATORIA A CONCURSO La Rectoría de la Escuela Secundaria N.º 16 “Profesor Gerardo Victorín” convoca a concurso de adjudicación de cargo, en el marco del Reglamento de Concursos, Resolución Ministerial N.º 783/12 M.T. y sus modificatorias, Resolución N.º 2300/22 C.G.E., artículo 136 de Jurado de Concursos. El acto concursal se llevará a cabo el día miércoles 2 de diciembre de 2026. 12:30 hs. PRECEPTOR/A 🔴 Un cargo de Preceptor/a – Suplente – Turno mañana. Hor",
+   "detalle": [],
+   "fechas": [
+    "2026-12-02"
+   ],
+   "materias": [],
+   "lugar": "el establecimiento escolar, con entrada por calle Urquiza",
+   "ordinal": "",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-01T12:49:00-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-02\"], \"i\": [], \"l\": \"el establecimiento escolar, con entrada por calle Urquiza\"}"
   }
  }
 }
