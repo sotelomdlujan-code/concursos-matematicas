@@ -24491,6 +24491,425 @@
    "avisado": false,
    "parser": 2,
    "firma": "{\"f\": [\"2026-12-09\"], \"i\": [], \"l\": \"\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-36-juana-paula-manso-desconvoca-concurso-concordia-2/": {
+   "titulo": "Escuela Secundaria N.º 36 “Juana Paula Manso”  DESCONVOCA CONCURSO – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "03/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Economía",
+     "buscada": false,
+     "hs": 2,
+     "curso": "4.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Miércoles de 15:05 a 16:25 hs."
+     ]
+    },
+    {
+     "materia": "Microeconomía",
+     "buscada": false,
+     "hs": 2,
+     "curso": "5.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Jueves de 16:25 a 17:45 hs."
+     ]
+    },
+    {
+     "materia": "Macroeconomía",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Martes de 15:05 a 15:40 hs. – Jueves de 15:05 a 16:25 hs."
+     ]
+    },
+    {
+     "materia": "Legislación Laboral y Prácticas Impositivas",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Jueves de 13:10 a 15:05 hs."
+     ]
+    },
+    {
+     "materia": "Derecho Comercial",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Miércoles de 16:25 a 17:45 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-09"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "",
+   "grupo": "9f63b49ba8d9194d",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T08:05:08-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-09\"], \"i\": [], \"l\": \"\"}",
+   "cancelacion": true,
+   "cancel_coincide": false
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-de-educacion-agrotecnica-n-o-152-manuel-maria-calderon-concordia-14/": {
+   "titulo": "Escuela de Educación Agrotécnica N.º 152 “Manuel María Calderón” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Taller de Producción Vegetal",
+     "buscada": false,
+     "hs": 6,
+     "curso": "2.º año",
+     "division": "",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "07:45",
+     "clases": [
+      "Jueves de 12:00 a 15:50 hs. – TOMA INMEDIATA."
+     ]
+    },
+    {
+     "materia": "Producción Forestal",
+     "buscada": false,
+     "hs": 5,
+     "curso": "7.º año",
+     "division": "",
+     "turno": "mañana",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "08:00",
+     "clases": [
+      "Viernes de 07:25 a 10:40 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "primera convocatoria",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T07:41:59-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-10\"], \"i\": [], \"l\": \"\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-36-juana-paula-manso-desconvoca-concurso-concordia-3/": {
+   "titulo": "Escuela Secundaria N.º 36 “Juana Paula Manso” DESCONVOCA CONCURSO – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Economía",
+     "buscada": false,
+     "hs": 2,
+     "curso": "4.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Miércoles de 15:05 a 16:25 hs."
+     ]
+    },
+    {
+     "materia": "Microeconomía",
+     "buscada": false,
+     "hs": 2,
+     "curso": "5.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Jueves de 16:25 a 17:45 hs."
+     ]
+    },
+    {
+     "materia": "Macroeconomía",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Martes de 15:05 a 15:40 hs. – Jueves de 15:05 a 16:25 hs."
+     ]
+    },
+    {
+     "materia": "Legislación Laboral y Prácticas Impositivas",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "interino",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Jueves de 13:10 a 15:05 hs."
+     ]
+    },
+    {
+     "materia": "Derecho Comercial",
+     "buscada": false,
+     "hs": 3,
+     "curso": "6.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-09",
+     "hora": "09:00",
+     "clases": [
+      "Miércoles de 16:25 a 17:45 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-09"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "",
+   "grupo": "9f63b49ba8d9194d",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T08:08:03-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-09\"], \"i\": [], \"l\": \"\"}",
+   "cancelacion": true,
+   "cancel_coincide": false
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-18-velez-sarsfield-concordia-35/": {
+   "titulo": "Escuela Secundaria N.º 18 “Vélez Sarsfield” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Biología",
+     "buscada": false,
+     "hs": 3,
+     "curso": "3.º año",
+     "division": "C",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "10:00",
+     "clases": [
+      "Jueves de 16:20 a 18:25 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "materias": [],
+   "lugar": "calle P. del Castillo N.º 690. Los aspirantes deberán presentarse en el lugar y horario indicado con credencial de puntaje oficial vigente, DNI y, de corresponder",
+   "ordinal": "primer llamado",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T10:55:41-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-10\"], \"i\": [], \"l\": \"calle P. del Castillo N.º 690. Los aspirantes deberán presentarse en el lugar y horario indicado con credencial de puntaje oficial vigente, DNI y, de corresponder\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-6-jorge-luis-borges-concordia-15/": {
+   "titulo": "Escuela Secundaria N.º 6 “Jorge Luis Borges” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": true,
+   "items": [
+    {
+     "materia": "Matemática",
+     "buscada": true,
+     "hs": 5,
+     "curso": "4.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "11:00",
+     "clases": [
+      "Martes de 13:45 a 14:20 hs. y de 17:45 a 18:20 hs. – Viernes de 15:50 a 17:00 hs. y de 17:10 a 17:45 hs."
+     ]
+    }
+   ],
+   "todos": [
+    {
+     "materia": "Matemática",
+     "buscada": true,
+     "hs": 5,
+     "curso": "4.º año",
+     "division": "A",
+     "turno": "tarde",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "11:00",
+     "clases": [
+      "Martes de 13:45 a 14:20 hs. y de 17:45 a 18:20 hs. – Viernes de 15:50 a 17:00 hs. y de 17:10 a 17:45 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "materias": [
+    "Matemática"
+   ],
+   "lugar": "",
+   "ordinal": "",
+   "grupo": "d7033b1b623e6406",
+   "issue": 61,
+   "issue_abierto": true,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T11:53:50-03:00",
+   "avisado": true,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-10\"], \"i\": [{\"buscada\": true, \"caracter\": \"suplente\", \"clases\": [\"Martes de 13:45 a 14:20 hs. y de 17:45 a 18:20 hs. – Viernes de 15:50 a 17:00 hs. y de 17:10 a 17:45 hs.\"], \"curso\": \"4.º año\", \"division\": \"A\", \"fecha\": \"2026-12-10\", \"hora\": \"11:00\", \"hs\": 5, \"materia\": \"Matemática\", \"turno\": \"tarde\"}], \"l\": \"\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-de-educacion-agrotecnica-n-o-24-gral-san-martin-estancia-grande-concordia/": {
+   "titulo": "Escuela de Educación Agrotécnica N.º 24 “Gral. San Martín” – Estancia Grande – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [],
+   "texto": "Compartir Tweet WhatsApp Imprimir Escuela de Educación Agrotécnica N.º 24 “Gral. San Martín” – Estancia Grande PRIMER LLAMADO A CONCURSO La Rectoría de la Escuela de Educación Agrotécnica N.º 24 “Gral. San Martín” convoca a concurso para el día jueves 10 de diciembre de 2026, en el marco del Acuerdo Paritario/Reglamento de Concursos, Resolución Ministerial N.º 783/12 M.T. y sus modificatorias, Resolución N.º 2300/22 CGE, para cubrir el siguiente cargo, conforme al artículo 137.º: 10:00 hs. 🔴 Un ",
+   "detalle": [],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "materias": [],
+   "lugar": "Ruta Nacional 14, km 244, Estancia Grande",
+   "ordinal": "primer llamado",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T11:57:13-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-10\"], \"i\": [], \"l\": \"Ruta Nacional 14, km 244, Estancia Grande\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/escuela-secundaria-n-o-11-dr-esteban-zorraquin-concordia-28/": {
+   "titulo": "Escuela Secundaria N.º 11 “Dr. Esteban Zorraquín” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "09/12/2026",
+   "visto": "2026-12-09T18:28-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Geografía",
+     "buscada": false,
+     "hs": 3,
+     "curso": "5.º año",
+     "division": "C",
+     "turno": "mañana",
+     "caracter": "suplente",
+     "fecha": "2026-12-10",
+     "hora": "12:30",
+     "clases": [
+      "Martes de 07:50 a 08:30 hs. – Jueves de 10:10 a 11:30 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "materias": [],
+   "lugar": "calles Perú y Facundo Quiroga",
+   "ordinal": "primera convocatoria",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-09T12:44:30-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-10\"], \"i\": [], \"l\": \"calles Perú y Facundo Quiroga\"}"
   }
  }
 }
