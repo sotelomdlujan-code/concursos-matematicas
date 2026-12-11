@@ -24836,8 +24836,8 @@
    "ordinal": "",
    "grupo": "d7033b1b623e6406",
    "issue": 61,
-   "issue_abierto": true,
-   "vencido": false,
+   "issue_abierto": false,
+   "vencido": true,
    "recordados": [],
    "modificado": "2026-12-09T11:53:50-03:00",
    "avisado": true,
@@ -25294,6 +25294,34 @@
    "avisado": false,
    "parser": 2,
    "firma": "{\"f\": [\"2026-12-11\"], \"i\": [], \"l\": \"calle De los Viñedos y Alvear\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/desconvocatoria-instituto-superior-de-especialidades-de-la-educacion-fisica-concordia-concordia-9/": {
+   "titulo": "Desconvocatoria – Instituto Superior de Especialidades de la Educación Física Concordia – CONCORDIA",
+   "fuente": "Concordia",
+   "fecha_pub": "11/12/2026",
+   "visto": "2026-12-11T16:14-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [],
+   "texto": "Compartir Tweet WhatsApp Imprimir La Rectoría del Instituto Superior de Especialidades de la Educación Física Concordia, convoca a registro de aspirantes por Resolución Nº 2300/12 CGE (Consejo Evaluador) y su modificatoria Resolución 1471/16 CGE. Resolución 1500/22 CGE. Resolución 0708/25 CGE, Circular 05/25 JC, Circular 8/25 JC, primer llamado por el término de cinco días hábiles a partir del 30/11/2026 hasta el 04/12/2026, para la cobertura del siguiente espacio curricular, que se detalla a co",
+   "detalle": [],
+   "fechas": [
+    "2026-11-30"
+   ],
+   "materias": [],
+   "lugar": "",
+   "ordinal": "primer llamado",
+   "grupo": "39bd74b44c035516",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": true,
+   "recordados": [],
+   "modificado": "2026-12-11T09:54:16-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-11-30\"], \"i\": [], \"l\": \"\"}",
+   "cancelacion": true,
+   "cancel_coincide": false
   }
  }
 }
