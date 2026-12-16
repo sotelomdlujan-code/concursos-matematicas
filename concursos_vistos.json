@@ -1,7 +1,7 @@
 {
  "version": 3,
  "estado": {
-  "fallas": 1,
+  "fallas": 0,
   "alertado": false,
   "issue_alerta": null,
   "ntfy_prueba": 1
@@ -25322,6 +25322,130 @@
    "firma": "{\"f\": [\"2026-11-30\"], \"i\": [], \"l\": \"\"}",
    "cancelacion": true,
    "cancel_coincide": false
+  },
+  "https://cge.entrerios.gov.ar/2026/12/centro-de-educacion-fisica-n-o-4-gral-san-martin-concordia/": {
+   "titulo": "Centro de Educación Física N.º 4 “Gral. San Martín” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "15/12/2026",
+   "visto": "2026-12-16T07:48-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Educación Física",
+     "buscada": false,
+     "hs": 20,
+     "curso": "",
+     "division": "",
+     "turno": "",
+     "caracter": "",
+     "fecha": "2026-12-21",
+     "hora": null,
+     "clases": [
+      "Lunes a viernes de 09:30 a 12:06 hs."
+     ]
+    },
+    {
+     "materia": "Educación Física",
+     "buscada": false,
+     "hs": 20,
+     "curso": "",
+     "division": "",
+     "turno": "",
+     "caracter": "",
+     "fecha": "2026-12-21",
+     "hora": null,
+     "clases": [
+      "Lunes a viernes de 12:20 a 15:00 hs."
+     ]
+    },
+    {
+     "materia": "Educación Física",
+     "buscada": false,
+     "hs": 20,
+     "curso": "",
+     "division": "",
+     "turno": "",
+     "caracter": "",
+     "fecha": "2026-12-21",
+     "hora": null,
+     "clases": [
+      "Lunes a viernes de 09:30 a 12:06 hs."
+     ]
+    },
+    {
+     "materia": "Guardavidas con reválida aprobada",
+     "buscada": false,
+     "hs": 20,
+     "curso": "",
+     "division": "",
+     "turno": "",
+     "caracter": "",
+     "fecha": "2026-12-21",
+     "hora": null,
+     "clases": [
+      "Lunes a viernes de 09:30 a 12:06 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-21"
+   ],
+   "materias": [],
+   "lugar": "Salto Uruguayo 504 E",
+   "ordinal": "",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-15T09:05:59-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-21\"], \"i\": [], \"l\": \"Salto Uruguayo 504 E\"}"
+  },
+  "https://cge.entrerios.gov.ar/2026/12/centro-de-educacion-fisica-n-o-4-gral-san-martin-concordia-2/": {
+   "titulo": "Centro de Educación Física N.º 4 “Gral. San Martín” – Concordia",
+   "fuente": "Concordia",
+   "fecha_pub": "15/12/2026",
+   "visto": "2026-12-16T07:48-03:00",
+   "relevante": false,
+   "items": [],
+   "todos": [
+    {
+     "materia": "Educación Física",
+     "buscada": false,
+     "hs": 20,
+     "curso": "",
+     "division": "",
+     "turno": "",
+     "caracter": "",
+     "fecha": "2026-12-21",
+     "hora": null,
+     "clases": [
+      "Lunes a viernes de 09:30 a 12:06 hs."
+     ]
+    }
+   ],
+   "texto": "",
+   "detalle": [],
+   "fechas": [
+    "2026-12-21"
+   ],
+   "materias": [],
+   "lugar": "Salto Uruguayo 504 E",
+   "ordinal": "",
+   "grupo": "",
+   "issue": null,
+   "issue_abierto": false,
+   "vencido": false,
+   "recordados": [],
+   "modificado": "2026-12-15T09:06:02-03:00",
+   "avisado": false,
+   "parser": 2,
+   "firma": "{\"f\": [\"2026-12-21\"], \"i\": [], \"l\": \"Salto Uruguayo 504 E\"}"
   }
  }
 }
