@@ -1,9 +1,9 @@
 {
  "version": 3,
  "estado": {
-  "fallas": 3,
-  "alertado": true,
-  "issue_alerta": 62,
+  "fallas": 0,
+  "alertado": false,
+  "issue_alerta": null,
   "ntfy_prueba": 1
  },
  "entradas": {
